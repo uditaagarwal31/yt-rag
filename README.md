@@ -1,9 +1,11 @@
-# 🎬 Ask Masoom's Channel — RAG over YouTube Transcripts
+# 🎬 YouTube Transcript Search — RAG-Powered Video Q&A
 
-Ask a question in plain English and get an answer drawn **only** from
-[@MasoomMinawala](https://www.youtube.com/@MasoomMinawala)'s YouTube videos,
-with citations that link to the exact moment in each video.
+Ask a question in plain English and get an answer drawn **only** from a
+YouTube channel's videos, with citations that link to the exact moment in
+each video. Point it at any channel by changing `CHANNEL_URL` in `config.py`.
 
+![Demo](docs/demo.gif)
+<!-- Record a short GIF or screenshot of the Streamlit app and save it as docs/demo.gif -->
 
 ## Why
 Hours of long-form video are hard to search: YouTube search matches titles,
@@ -78,6 +80,7 @@ eval/questions.jsonl        test questions
 python3 -m venv .venv && source .venv/bin/activate
 python -m pip install -r requirements.txt
 cp .env.example .env        # add your ANTHROPIC_API_KEY
+# set CHANNEL_URL in config.py to the channel you want to search
 
 python step1_list_videos.py
 python step2_fetch_transcripts.py --limit 20   # run in batches; re-runnable
