@@ -1,4 +1,4 @@
-# 🎬 YouTube Transcript Search — RAG-Powered Video Q&A
+# 🎬 ClipSearch: RAG-Powered Q&A over YouTube Videos
 
 Ask a question in plain English and get an answer drawn **only** from a
 YouTube channel's videos, with citations that link to the exact moment in
